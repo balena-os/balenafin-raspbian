@@ -1,4 +1,4 @@
-ARG DISTRO=buster
+ARG DISTRO=buster@sha256:4e94f10fb86a150c11f37a34b4b2014c1f13e39e273be9b39c0584396abbeebd
 FROM balenalib/rpi-raspbian:${DISTRO}
 
 RUN apt-get update
